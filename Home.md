@@ -12,9 +12,11 @@ To test the codes on your machine
 `$ npm install`
 
 go to folder ./LEDControl and type 
+
 `$ node .`
 
 Generate the services for use in Angular
+
 `$ lb-ng server/server.js client/js/services/lb-services.js`
 
 Copy the info between the "+++" and "---" and paste into the import with clipboard in node-red to see the flow use to test the API created
