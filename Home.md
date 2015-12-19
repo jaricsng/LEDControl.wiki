@@ -15,7 +15,7 @@ go to folder ./LEDControl and type
 
 `$ node .`
 
-Generate the services for use in Angular
+[Generate the services](https://docs.strongloop.com/display/public/LB/Create+AngularJS+client#CreateAngularJSclient-Generatelb-services.js) for use in Angular
 
 `$ lb-ng server/server.js client/js/services/lb-services.js`
 
