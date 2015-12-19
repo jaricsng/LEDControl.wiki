@@ -9,6 +9,7 @@ To shows how one can quickly create API with StrongLoop.
 To test the codes on your machine
 
 `$ git clone https://github.com/jaricsng/LEDControl`
+
 `$ npm install`
 
 go to folder ./LEDControl and type 
